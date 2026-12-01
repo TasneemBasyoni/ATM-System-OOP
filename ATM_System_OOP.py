@@ -1,7 +1,3 @@
-""" Name: Tasneem Ahmed Ismail Ali Basyoni
-    Code: 25020078
-    Assignment_01 """
-
 ## Class ##
 class BankAccount:
 
